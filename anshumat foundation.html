@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!-- saved from url=(0027)http://127.0.0.1:5500/#home -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>anshumat foundation</title>
+  <link rel="stylesheet" href="./anshumat foundation_files/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <h1 class="logo">Anshumat Foundation</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="http://127.0.0.1:5500/#home">Home</a></li>
+          <li><a href="http://127.0.0.1:5500/#about">About</a></li>
+          <li><a href="http://127.0.0.1:5500/#programs">Programs</a></li>
+          <li><a href="http://127.0.0.1:5500/#events">Events</a></li>
+          <li><a href="http://127.0.0.1:5500/#volunteer">Volunteer</a></li>
+          <li><a href="http://127.0.0.1:5500/#partner">Partner</a></li>
+          <li><a href="http://127.0.0.1:5500/#news">News</a></li>
+          <li><a href="http://127.0.0.1:5500/#donate">Donate</a></li>
+          <li><a href="http://127.0.0.1:5500/#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h2>Educate. Empower. Transform.</h2>
+      <p>Creating brighter futures through education, skills, and leadership.</p>
+      <div class="hero-buttons">
+        <a href="http://127.0.0.1:5500/#volunteer" class="btn">Volunteer</a>
+        <a href="http://127.0.0.1:5500/#partner" class="btn btn-outline">Partner with Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>We are a non-profit organization dedicated to empowering communities through education, skill development, and leadership programs.</p>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="section bg-light">
+    <div class="container">
+      <h2>Our Programs</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Education</h3>
+          <p>Accessible learning for all ages.</p>
+        </div>
+        <div class="card">
+          <h3>Skills</h3>
+          <p>Practical training for sustainable livelihoods.</p>
+        </div>
+        <div class="card">
+          <h3>Empowerment</h3>
+          <p>Leadership and self-reliance initiatives.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events" class="section">
+    <div class="container">
+      <h2>Upcoming Events</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Digital Literacy Camp</h3>
+          <p>Oct 12, 2025 — Patna, Bihar</p>
+        </div>
+        <div class="card">
+          <h3>Youth Skills Workshop</h3>
+          <p>Nov 03, 2025 — Gaya, Bihar</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer -->
+  <section id="volunteer" class="section bg-light">
+    <div class="container">
+      <h2>Volunteer with Us</h2>
+      <p>Join our mission and make a difference in your community.</p>
+      <button class="btn" onclick="openForm(&#39;volunteer&#39;)">Sign Up</button>
+    </div>
+  </section>
+
+  <!-- Partner -->
+  <section id="partner" class="section">
+    <div class="container">
+      <h2>Partner with Us</h2>
+      <p>Collaborate to create lasting impact.</p>
+      <button class="btn" onclick="openForm(&#39;partner&#39;)">Get in Touch</button>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="section bg-light">
+    <div class="container">
+      <h2>Latest News</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Community Impact Report</h3>
+          <p>Read about our recent achievements.</p>
+        </div>
+        <div class="card">
+          <h3>New Skills Program Launched</h3>
+          <p>Empowering youth with digital skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate -->
+  <section id="donate" class="section donate-section">
+    <div class="container">
+      <h2>Support Our Cause</h2>
+      <p>Your contribution helps us reach more people in need.</p>
+      <a href="http://127.0.0.1:5500/#" class="btn">Donate Now</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required="">
+        <input type="email" placeholder="Your Email" required="">
+        <textarea placeholder="Your Message" required=""></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Anshumat Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./anshumat foundation_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
